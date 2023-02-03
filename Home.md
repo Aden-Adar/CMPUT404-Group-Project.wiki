@@ -1,4 +1,4 @@
-# Our Team:
+# Group Members:
 
 <table role="table">
   <thead>
