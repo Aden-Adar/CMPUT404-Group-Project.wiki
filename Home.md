@@ -1,0 +1,22 @@
+# Our Team:
+
+<table role="table">
+  <thead>
+    <tr>
+      <th align="center"><a href="https://github.com/Aden-Adar">Aden A.</a></th>
+      <th align="center"><a href="https://github.com/abrarhs">Abrar H.</a></th>
+      <th align="center"><a href="https://github.com/adhanani90">Alim D.</a></th>
+      <th align="center"><a href="https://github.com/mehul-gadhia">Mehul G.</a></th>
+      <th align="center"><a href="https://github.com/kdpone">Klyde P.</a></th>    
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/77550086?v=4"></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/77550655?v=4"></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/77396180?v=4"></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/74429950?v=4"></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/90025836?s=400&u=53b41373ac623cae106b02ffcd9b4868d2dd9f57&v=4"></a></td>
+    </tr>
+  </tbody>
+</table>
