@@ -16,7 +16,7 @@
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/77550655?v=4"></a></td>
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/77396180?v=4"></a></td>
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/74429950?v=4"></a></td>
-      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/90025836?s=400&u=53b41373ac623cae106b02ffcd9b4868d2dd9f57&v=4"></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/90025836?w=420&h=420&v=4"></a></td>
     </tr>
   </tbody>
 </table>
