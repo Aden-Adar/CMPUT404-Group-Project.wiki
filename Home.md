@@ -24,4 +24,4 @@
 # Part 1:
 * [Product Backlog](https://github.com/Aden-Adar/CMPUT404-Group-Project/wiki/Part-1)
 * [Database Design]
-* [Wireframe]
+* [Wireframe](https://github.com/Aden-Adar/CMPUT404-Group-Project/wiki/Wireframes)
