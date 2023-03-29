@@ -3,3 +3,8 @@
 * https://www.django-rest-framework.org/api-guide/relations/
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
 * https://www.youtube.com/watch?v=c708Nf0cHrs
+* https://bobbyhadz.com/blog/react-onclick-redirect
+* https://mui.com/joy-ui/getting-started/tutorial/
+* https://mui.com/material-ui/
+* https://rapidapi.com/guides/axios-async-await
+* https://www.freecodecamp.org/news/fetch-data-react/
