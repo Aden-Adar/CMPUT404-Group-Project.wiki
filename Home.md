@@ -21,7 +21,7 @@
   </tbody>
 </table>
  
-* [Project Specs(https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org#project-distributed-social-networking)]
+* [Project Specs](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org#project-distributed-social-networking)]
 * [Product Backlog](https://github.com/Aden-Adar/CMPUT404-Group-Project/wiki/Part-1)
 * [Database Design](https://user-images.githubusercontent.com/90025836/223782001-e06bdd16-943c-4c97-bd41-50e3f190b1d5.png)
 * [Wireframes](https://github.com/Aden-Adar/CMPUT404-Group-Project/wiki/Wireframes) 
