@@ -9,3 +9,4 @@
 * https://rapidapi.com/guides/axios-async-await
 * https://www.freecodecamp.org/news/fetch-data-react/
 * https://www.youtube.com/watch?v=sp9r6hSWH_o
+* https://github.com/remarkjs/react-markdown
